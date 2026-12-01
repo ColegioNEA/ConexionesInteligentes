@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CI NEA · Conexiones Inteligentes</title>
+  <meta name="description" content="Conexiones Inteligentes (CI NEA): propuesta institucional del Colegio NEA La Plata, enmarcada en el Acuerdo Institucional de Convivencia, para aprender con atención, vincularnos con presencia y usar la tecnología con criterio.">
+  <meta property="og:title" content="CI NEA · Conexiones Inteligentes">
+  <meta property="og:description" content="Aprender con atención. Vincularnos con presencia. Usar la tecnología con criterio.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#456fac">
+  <link rel="icon" href="assets/nea-logo.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+<symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+<symbol id="i-arrow-left-right" viewBox="0 0 24 24"><path d="M8 3 4 7l4 4"/><path d="M4 7h16"/><path d="m16 21 4-4-4-4"/><path d="M20 17H4"/></symbol>
+<symbol id="i-book-open" viewBox="0 0 24 24"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></symbol>
+<symbol id="i-brain" viewBox="0 0 24 24"><path d="M12 18V5"/><path d="M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4"/><path d="M17.598 6.5A3 3 0 1 0 12 5a3 3 0 1 0-5.598 1.5"/><path d="M17.997 5.125a4 4 0 0 1 2.526 5.77"/><path d="M18 18a4 4 0 0 0 2-7.464"/><path d="M19.967 17.483A4 4 0 1 1 12 18a4 4 0 1 1-7.967-.517"/><path d="M6 18a4 4 0 0 1-2-7.464"/><path d="M6.003 5.125a4 4 0 0 0-2.526 5.77"/></symbol>
+<symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-file-text" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
+<symbol id="i-hand" viewBox="0 0 24 24"><path d="M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2"/><path d="M14 10V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2"/><path d="M10 10.5V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></symbol>
+<symbol id="i-lightbulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></symbol>
+<symbol id="i-messages-square" viewBox="0 0 24 24"><path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/><path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"/></symbol>
+<symbol id="i-smartphone" viewBox="0 0 24 24"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></symbol>
+<symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/><circle cx="4" cy="20" r="2"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+<symbol id="i-timer" viewBox="0 0 24 24"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></symbol>
+<symbol id="i-lock-open" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 9.9-1"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></symbol>
+<symbol id="i-repeat" viewBox="0 0 24 24"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></symbol>
+<symbol id="i-hammer" viewBox="0 0 24 24"><path d="m15 12-9.373 9.373a1 1 0 0 1-3.001-3L12 9"/><path d="m18 15 4-4"/><path d="m21.5 11.5-1.914-1.914A2 2 0 0 1 19 8.172v-.344a2 2 0 0 0-.586-1.414l-1.657-1.657A6 6 0 0 0 12.516 3H9l1.243 1.243A6 6 0 0 1 12 8.485V10l2 2h1.172a2 2 0 0 1 1.414.586L18.5 14.5"/></symbol>
+<symbol id="i-flask-conical" viewBox="0 0 24 24"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2"/><path d="M6.453 15h11.094"/><path d="M8.5 2h7"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></symbol>
+<symbol id="i-clapperboard" viewBox="0 0 24 24"><path d="m12.296 3.464 3.02 3.956"/><path d="M20.2 6 3 11l-.9-2.4c-.3-1.1.3-2.2 1.3-2.5l13.5-4c1.1-.3 2.2.3 2.5 1.3z"/><path d="M3 11h18v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="m6.18 5.276 3.1 3.899"/></symbol>
+<symbol id="i-film" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M7 3v18"/><path d="M3 7.5h4"/><path d="M3 12h18"/><path d="M3 16.5h4"/><path d="M17 3v18"/><path d="M17 7.5h4"/><path d="M17 16.5h4"/></symbol>
+<symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12"/><path d="M20 4 8.12 15.88"/><circle cx="6" cy="18" r="3"/><path d="M14.8 14.8 20 20"/></symbol>
+<symbol id="i-mic" viewBox="0 0 24 24"><path d="M12 19v3"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><rect x="9" y="2" width="6" height="13" rx="3"/></symbol>
+<symbol id="i-quote" viewBox="0 0 24 24"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></symbol>
+<symbol id="i-circle-play" viewBox="0 0 24 24"><path d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"/><circle cx="12" cy="12" r="10"/></symbol>
+<symbol id="i-house" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+<symbol id="i-handshake" viewBox="0 0 24 24"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></symbol>
+<symbol id="i-network" viewBox="0 0 24 24"><rect x="16" y="16" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></symbol>
+<symbol id="i-shield-check" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+<symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></symbol>
+<symbol id="i-external-link" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+</svg>
+
+<a class="sr-only" href="#contenido">Saltar al contenido</a>
+
+<!-- ======================= NAVEGACIÓN ======================= -->
+<header class="site-header" id="top">
+  <div class="bar" aria-hidden="true"></div>
+  <div class="container nav">
+    <a href="#inicio" class="brand-link">
+      <img src="assets/nea-logo.png" alt="Logo Colegio NEA" width="300" height="280">
+      <span class="sep" aria-hidden="true"></span>
+      <span class="names"><b>CI NEA</b><small>Conexiones Inteligentes</small></span>
+    </a>
+
+    <nav class="nav-links" aria-label="Navegación principal">
+      <a href="#inicio">El proyecto</a>
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#por-que">Por qué importa</a>
+      <a href="#capsulas">Cápsulas</a>
+      <a href="#familia">En familia</a>
+      <a href="#acuerdos">Recursos</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="#capsulas" class="btn btn-primary btn-sm nav-cta">Ver las cápsulas</a>
+      <button class="menu-btn" type="button" aria-label="Abrir menú" aria-controls="menu-movil" data-open-menu>
+        <svg class="ico"><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<dialog class="sheet" id="menu-movil" aria-label="Menú">
+  <div class="sheet-head">
+    <b>CI NEA</b>
+    <button class="icon-btn" type="button" aria-label="Cerrar menú" data-close><svg class="ico"><use href="#i-x"/></svg></button>
+  </div>
+  <nav aria-label="Navegación móvil">
+    <a href="#inicio">El proyecto</a>
+    <a href="#como-funciona">Cómo funciona</a>
+    <a href="#por-que">Por qué importa</a>
+    <a href="#capsulas">Cápsulas</a>
+    <a href="#familia">En familia</a>
+    <a href="#acuerdos">Recursos</a>
+    <a href="#capsulas" class="btn btn-primary">Ver las cápsulas</a>
+  </nav>
+</dialog>
+
+<main class="container" id="contenido">
+
+  <!-- ======================= 01 · PORTADA ======================= -->
+  <section id="inicio" class="panel" aria-labelledby="t-inicio">
+    <div class="inner">
+      <div class="hero glass">
+        <div class="blob" aria-hidden="true"></div>
+        <div class="hero-solo first-load">
+          <div class="orbita orbita-hero" data-orbita>
+            <div class="orb-ring">
+              <svg class="orb-rays" viewBox="0 0 100 100" aria-hidden="true">
+                <defs>
+                  <linearGradient id="rayo-grad" x1="0" y1="1" x2="0" y2="0">
+                    <stop offset="0" stop-color="#456fac"/>
+                    <stop offset="1" stop-color="#30bde4" stop-opacity=".55"/>
+                  </linearGradient>
+                  <path id="rayo" d="M 48.6 50 L 49.6 14 Q 50 12.6 50.4 14 L 51.4 50 Z" fill="url(#rayo-grad)"/>
+                </defs>
+                <circle cx="50" cy="50" r="36" fill="none" stroke="#30bde4" stroke-opacity=".45" stroke-width=".4" stroke-dasharray="1.2 1.8"/>
+                <use href="#rayo" transform="rotate(0 50 50)" data-rayo="aprendizaje"/><use href="#rayo" transform="rotate(72 50 50)" data-rayo="vinculos"/><use href="#rayo" transform="rotate(144 50 50)" data-rayo="convivencia"/><use href="#rayo" transform="rotate(216 50 50)" data-rayo="ciudadania"/><use href="#rayo" transform="rotate(288 50 50)" data-rayo="habitos"/>
+              </svg>
+              <ul class="orb-items" aria-label="Ejes de Conexiones Inteligentes">
+              <li class="orb-item" style="--a:0deg" data-orb="aprendizaje"><span class="orb-pill"><b>Aprendizaje</b></span></li>
+              <li class="orb-item" style="--a:72deg" data-orb="vinculos"><span class="orb-pill"><b>Vínculos</b></span></li>
+              <li class="orb-item" style="--a:144deg" data-orb="convivencia"><span class="orb-pill"><b>Convivencia</b></span></li>
+              <li class="orb-item" style="--a:216deg" data-orb="ciudadania"><span class="orb-pill"><b>Ciudadanía</b></span></li>
+              <li class="orb-item" style="--a:288deg" data-orb="habitos"><span class="orb-pill"><b>Hábitos</b></span></li>
+              </ul>
+            </div>
+            <div class="orb-centro orb-logo">
+              <img src="assets/logo-ci-centro.png" alt="" width="600" height="560">
+              <h1 id="t-inicio"><span>Conexiones</span> <span>Inteligentes</span> <small>NEA</small></h1>
+            </div>
+          </div>
+            <p class="lead mt-4">Aprender con atención. Vincularnos con presencia. Usar la tecnología con criterio.</p>
+            <div class="stack mt-4 hero-txt">
+              <p class="prose">En NEA entendemos que aprender implica explorar, pensar, crear, compartir y construir conocimientos a través de experiencias diversas.</p>
+              <p class="prose">Conexiones Inteligentes es una propuesta institucional que promueve el desarrollo de la atención, la autonomía, la ciudadanía digital y los vínculos, integrando las tecnologías de manera consciente y pedagógicamente significativa.</p>
+              <p class="prose">Porque aprender a conectarnos también significa aprender a elegir, participar y construir con otros.</p>
+            </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= 02 · EL DESAFÍO ======================= -->
+  <section id="desafio" class="panel" aria-labelledby="t-desafio">
+    <div class="inner">
+      <h2 class="h2 reveal" id="t-desafio">Una realidad cotidiana. Una respuesta educativa.</h2>
+      <div class="desafio-grid mt-6">
+        <div class="desafio-main">
+        <div class="stack reveal">
+          <p class="prose">El aprendizaje requiere atención sostenida, participación activa y continuidad en el trabajo cotidiano.</p>
+          <div class="pilares reveal-group">
+            <div class="pilar glass lift" style="--i:0"><span class="badge light"><svg class="ico"><use href="#i-brain"/></svg></span>Atención</div>
+            <div class="pilar glass lift" style="--i:1"><span class="badge light"><svg class="ico"><use href="#i-users"/></svg></span>Vínculos</div>
+            <div class="pilar glass lift" style="--i:2"><span class="badge light"><svg class="ico"><use href="#i-compass"/></svg></span>Autonomía</div>
+          </div>
+        </div>
+
+      <div class="timeline glass mt-8 reveal">
+        <div class="top">
+          <span class="kicker">Línea de tiempo del proyecto</span>
+        </div>
+        <div class="tl-track">
+          <span class="rail" aria-hidden="true"></span>
+          <ol class="tl-steps" aria-label="Etapas del proyecto">
+            <li><span class="tl-dot"><span class="core glass"><svg class="ico"><use href="#i-eye"/></svg></span></span><div class="tl-txt"><span class="num">01</span> <b class="lbl">Observación</b><p>Registro de lo que ocurre en las aulas: interrupciones, atención y dinámicas de vínculo.</p></div></li>
+            <li><span class="tl-dot"><span class="core glass"><svg class="ico"><use href="#i-smartphone"/></svg></span></span><div class="tl-txt"><span class="num">02</span> <b class="lbl">Bolsilleros</b><p>En el aula se incorporan bolsilleros etiquetados para que los estudiantes depositen sus dispositivos antes de cada clase.</p></div></li>
+            <li><span class="tl-dot"><span class="core glass"><svg class="ico"><use href="#i-play"/></svg></span></span><div class="tl-txt"><span class="num">03</span> <b class="lbl">Cápsulas</b><p>Producciones audiovisuales breves creadas por estudiantes para pensar el uso digital.</p></div></li>
+            <li><span class="tl-dot"><span class="core glass"><svg class="ico"><use href="#i-heart"/></svg></span></span><div class="tl-txt"><span class="num">04</span> <b class="lbl">Familias</b><p>Encuentros y materiales para acompañar los acuerdos digitales también en casa.</p></div></li>
+            <li><span class="tl-dot"><span class="core glass"><svg class="ico"><use href="#i-users"/></svg></span></span><div class="tl-txt"><span class="num">05</span> <b class="lbl">CIC</b><p>Consejo Institucional de Convivencia: estudiantes participan en la construcción y revisión del AIC.</p></div></li>
+            <li><span class="tl-dot"><span class="core glass"><svg class="ico"><use href="#i-compass"/></svg></span></span><div class="tl-txt"><span class="num">06</span> <b class="lbl">Investigación</b><p>Sistematización de datos y aprendizajes para revisar y proyectar la propuesta.</p></div></li>
+          </ol>
+        </div>
+      </div>
+        </div>
+        <figure class="desafio-foto reveal">
+          <img src="assets/ph-bolsillero-aula.jpg" alt="Bolsillero con los celulares guardados en la pared del aula; al fondo, estudiantes trabajando en sus bancos" width="900" height="1518" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= 03 · CÓMO FUNCIONA ======================= -->
+  <section id="como-funciona" class="panel" aria-labelledby="t-como">
+    <div class="inner">
+      <h2 class="h2 reveal" id="t-como">Una pauta simple que organiza el aula</h2>
+
+      <div class="pasos">
+        <span class="line" aria-hidden="true"></span>
+        <div class="grid reveal-group">
+          <article class="paso card glass" style="--i:0">
+            <span class="n">1</span>
+            <h3><svg class="ico"><use href="#i-smartphone"/></svg>Guardar</h3>
+            <p class="small">Al comenzar la clase, cada estudiante coloca su teléfono en el espacio numerado que tiene asignado.</p>
+          </article>
+          <article class="paso card glass" style="--i:1">
+            <span class="n">2</span>
+            <h3><svg class="ico"><use href="#i-book-open"/></svg>Aprender</h3>
+            <p class="small">El dispositivo permanece visible y resguardado mientras se desarrolla la clase.</p>
+          </article>
+          <article class="paso card glass" style="--i:2">
+            <span class="n">3</span>
+            <h3><svg class="ico"><use href="#i-lock-open"/></svg>Activar con propósito</h3>
+            <p class="small">Cuando una actividad lo requiere, el docente habilita su uso con propósito, tiempo y consigna definidos.</p>
+          </article>
+          <article class="paso card glass" style="--i:3">
+            <span class="n">4</span>
+            <h3><svg class="ico"><use href="#i-hand"/></svg>Recuperar</h3>
+            <p class="small">Al finalizar el período acordado, cada estudiante recupera su teléfono.</p>
+          </article>
+        </div>
+      </div>
+
+      <div class="aic-strip reveal">
+        <span class="badge brand"><svg class="ico"><use href="#i-shield-check"/></svg></span>
+        <p>Esta pauta forma parte del <strong><a class="aic" href="assets/docs/AIC_NEA_2026.pdf#page=9" target="_blank" rel="noopener" title="Ver el Acuerdo Institucional de Convivencia (PDF)">Acuerdo Institucional de Convivencia (AIC)</a></strong>, que rige las normas y propuestas de convivencia de NEA durante todo el año. Su claridad cuida el tiempo de enseñar, reduce interrupciones y amplía la disponibilidad para participar.</p>
+      </div>
+
+      <div class="row mt-5 reveal">
+        <button type="button" class="btn btn-ghost" data-modal="m-protocolo"><svg class="ico"><use href="#i-file-text"/></svg> Conocer el protocolo del AIC</button>
+        <a class="btn btn-soft" href="assets/docs/AIC_NEA_2026.pdf#page=9" target="_blank" rel="noopener" title="Ver el Acuerdo Institucional de Convivencia (PDF)"><svg class="ico"><use href="#i-file-text"/></svg> Ver el AIC (PDF)</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= 04 · IDEA CENTRAL ======================= -->
+  <section id="idea" class="panel" aria-labelledby="t-idea">
+    <div class="inner">
+      <div class="idea reveal">
+        <div class="hatch" aria-hidden="true"></div>
+        <div class="grid-2">
+          <div>
+            <span class="pill"><svg class="ico"><use href="#i-lightbulb"/></svg> La idea central</span>
+            <h2 class="big" id="t-idea">Organizar el aula es parte de aprender a elegir.</h2>
+            <div class="txt">
+              <p>CI NEA articula organización del aula, atención y memoria, convivencia, ciudadanía digital, participación estudiantil, producción audiovisual, diálogo familiar y construcción institucional de acuerdos en el marco del <a class="aic" href="assets/docs/AIC_NEA_2026.pdf#page=23" target="_blank" rel="noopener" title="Ver el Acuerdo Institucional de Convivencia (PDF)">AIC</a>.</p>
+              <p>La propuesta reconoce el valor de la tecnología cuando existe una intención clara, y protege los momentos en los que aprender requiere concentración, intercambio cara a cara, lectura, escritura y contacto con materiales concretos.</p>
+            </div>
+          </div>
+
+          <div class="nodos-box">
+            <div class="nodos" data-nodos>
+              <button type="button" class="nodo" data-ejes="1,4,8" data-text="El aula es el espacio donde la pauta se vuelve rutina compartida."><svg class="ico"><use href="#i-book-open"/></svg>Aula</button>
+              <button type="button" class="nodo" data-ejes="1,4" data-text="Menos interrupciones para sostener la tarea y profundizar."><svg class="ico"><use href="#i-brain"/></svg>Atención</button>
+              <button type="button" class="nodo" data-ejes="3,6" data-text="Escucha, respeto y cuidado entre quienes comparten el aula."><svg class="ico"><use href="#i-users"/></svg>Convivencia</button>
+              <button type="button" class="nodo" data-ejes="6,7" data-text="Criterio para habitar y producir en entornos digitales."><svg class="ico"><use href="#i-compass"/></svg>Ciudadanía</button>
+              <button type="button" class="nodo" data-ejes="2,3,5" data-text="Protagonistas que investigan, opinan y transforman los acuerdos."><svg class="ico"><use href="#i-sparkles"/></svg>Estudiantes</button>
+              <button type="button" class="nodo" data-ejes="3,6" data-text="La conversación continúa en casa y vuelve a la escuela."><svg class="ico"><use href="#i-heart"/></svg>Familias</button>
+              <button type="button" class="nodo" data-ejes="7,8" data-text="Cápsulas y proyectos donde la tecnología tiene propósito."><svg class="ico"><use href="#i-play"/></svg>Producciones</button>
+              <button type="button" class="nodo" data-ejes="5,6" data-text="El AIC ordena pautas, normas y propuestas, y se revisa cada año."><svg class="ico"><use href="#i-target"/></svg>AIC</button>
+            </div>
+            <div class="ejes-mini" aria-label="Ejes de trabajo" data-ejes-mini>
+              <span data-eje="1">Atención</span><span data-eje="2">Motivación</span><span data-eje="3">Bienestar</span><span data-eje="4">Multitarea</span>
+              <span data-eje="5">Hábitos</span>
+            </div>
+            <span class="nodos-hint" data-nodos-hint aria-live="polite"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= 05 · POR QUÉ ======================= -->
+  <section id="por-que" class="panel" aria-labelledby="t-porque">
+    <div class="inner">
+      <h2 class="display reveal" id="t-porque">Conectarnos también es <span class="grad-text">elegir</span></h2>
+      <div class="mt-6">
+        <div class="stack reveal">
+          <p class="prose">Una conexión inteligente ocurre cuando relacionamos una idea nueva con lo que ya sabemos, conversamos y construimos con otros, reconocemos lo que sentimos, elegimos la herramienta adecuada y conectamos el esfuerzo presente con una meta futura.</p>
+          <p class="prose">La tecnología permanece al servicio de las personas, los vínculos y el aprendizaje. Elegir una pausa digital también es una forma de conectarnos con mayor profundidad.</p>
+          <div class="conexiones reveal-group">
+            <div class="conexion glass"><span class="badge light"><svg class="ico"><use href="#i-brain"/></svg></span><span><b>Con las ideas</b><span>Relacionar lo nuevo con lo que ya sabemos.</span></span></div>
+            <div class="conexion glass"><span class="badge light"><svg class="ico"><use href="#i-users"/></svg></span><span><b>Con los otros</b><span>Conversar, escuchar y construir en conjunto.</span></span></div>
+            <div class="conexion glass"><span class="badge light"><svg class="ico"><use href="#i-heart"/></svg></span><span><b>Con uno mismo</b><span>Reconocer lo que sentimos y cómo aprendemos.</span></span></div>
+            <div class="conexion glass"><span class="badge light"><svg class="ico"><use href="#i-timer"/></svg></span><span><b>Con el futuro</b><span>Unir el esfuerzo presente con una meta propia.</span></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= 06 · SEIS CLAVES ======================= -->
+  <section id="claves" class="panel" aria-labelledby="t-claves">
+    <div class="inner">
+      <div class="max-3xl stack reveal">
+        <h2 class="h2" id="t-claves">Seis claves para aprender con presencia</h2>
+        <p class="prose">Fundamentos que explican por qué la atención, los vínculos y los hábitos sostienen el aprendizaje. Cada clave incluye un ejemplo concreto de la vida escolar.</p>
+      </div>
+      <div class="grid cols-2-md cols-3-lg mt-8 reveal-group">
+        <article class="clave card glass" style="--i:0"><span class="head"><span class="badge brand"><svg class="ico"><use href="#i-target"/></svg></span><h3>Atención</h3></span><p class="small">Los ambientes de aprendizaje organizados favorecen la continuidad, la concentración y la profundización de los conocimientos.</p><p class="clave-ej"><b>En clase:</b> bloques de trabajo sin notificaciones, con una consigna a la vez y un cierre compartido.</p></article>
+        <article class="clave card glass" style="--i:1"><span class="head"><span class="badge light"><svg class="ico"><use href="#i-brain"/></svg></span><h3>Memoria de trabajo</h3></span><p class="small">Resolver, comprender, escribir o argumentar exige retener y transformar información. Una atención más disponible fortalece esos procesos.</p><p class="clave-ej"><b>En clase:</b> resolución por pasos, apuntes propios y explicaciones orales entre compañeros.</p></article>
+        <article class="clave card glass" style="--i:2"><span class="head"><span class="badge brand"><svg class="ico"><use href="#i-users"/></svg></span><h3>Vínculos y bienestar</h3></span><p class="small">La mirada, la escucha y el trabajo compartido construyen pertenencia. Estar presentes habilita conversaciones, ayuda y reconocimiento entre compañeros.</p><p class="clave-ej"><b>En clase:</b> rondas breves de conversación y trabajo en pequeños grupos rotativos.</p></article>
+        <article class="clave card glass" style="--i:3"><span class="head"><span class="badge light"><svg class="ico"><use href="#i-repeat"/></svg></span><h3>Motivación y hábitos</h3></span><p class="small">El aprendizaje tiene una temporalidad propia: práctica, perseverancia y revisión. Comprender la lógica de las recompensas inmediatas ayuda a elegir con autonomía.</p><p class="clave-ej"><b>En clase:</b> metas visibles, seguimiento del propio progreso y revisión de producciones.</p></article>
+        <article class="clave card glass" style="--i:4"><span class="head"><span class="badge brand"><svg class="ico"><use href="#i-timer"/></svg></span><h3>Una cosa por vez</h3></span><p class="small">La multitarea suele ser una alternancia rápida entre estímulos. Recuperar el foco permite comprender mejor y disfrutar la satisfacción de completar una tarea.</p><p class="clave-ej"><b>En clase:</b> una pantalla, una tarea, un tiempo definido y un cierre antes de continuar.</p></article>
+        <article class="clave card glass" style="--i:5"><span class="head"><span class="badge light"><svg class="ico"><use href="#i-sparkles"/></svg></span><h3>Plasticidad cerebral</h3></span><p class="small">Los hábitos pueden transformarse. Una rutina sostenida, acompañada por reflexión, fortalece nuevas formas de estudiar, participar y regular impulsos.</p><p class="clave-ej"><b>En clase:</b> rutinas estables, reflexión periódica y ajustes acordados con el grupo.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= 07 · TECNOLOGÍA CON PROPÓSITO ======================= -->
+  <section id="proposito" class="panel" aria-labelledby="t-proposito">
+    <div class="inner">
+      <div class="max-3xl stack reveal">
+        <h2 class="h2" id="t-proposito">Elegimos la herramienta según la experiencia</h2>
+        <p class="prose">En NEA la innovación comienza con una pregunta pedagógica: ¿qué experiencia ayuda a comprender, crear o comunicar mejor? A veces la respuesta está en un libro, una conversación, una maqueta, un instrumento o un material de laboratorio. Otras veces, en programar, investigar, filmar, editar o diseñar con tecnología digital.</p>
+        <p class="prose">CI NEA amplía el repertorio y le da a cada herramienta su momento, tal como lo establece el <a class="aic" href="assets/docs/AIC_NEA_2026.pdf" target="_blank" rel="noopener" title="Ver el Acuerdo Institucional de Convivencia (PDF)">AIC</a> para la activación con propósito.</p>
+      </div>
+
+      <div class="herramientas">
+        <div class="chiplist glass reveal">
+          <span class="kicker">Experiencias tangibles</span>
+          <div class="chips reveal-group">
+            <span class="tchip light" style="--i:0"><svg class="ico"><use href="#i-lightbulb"/></svg>Leer</span>
+            <span class="tchip light" style="--i:1"><svg class="ico"><use href="#i-messages-square"/></svg>Escribir</span>
+            <span class="tchip light" style="--i:2"><svg class="ico"><use href="#i-hammer"/></svg>Construir</span>
+            <span class="tchip light" style="--i:3"><svg class="ico"><use href="#i-compass"/></svg>Medir</span>
+            <span class="tchip light" style="--i:4"><svg class="ico"><use href="#i-users"/></svg>Debatir</span>
+            <span class="tchip light" style="--i:5"><svg class="ico"><use href="#i-flask-conical"/></svg>Experimentar</span>
+            <span class="tchip light" style="--i:6"><svg class="ico"><use href="#i-heart"/></svg>Dramatizar</span>
+          </div>
+        </div>
+        <span class="swap-ico" aria-hidden="true"><svg class="ico"><use href="#i-arrow-left-right"/></svg></span>
+        <div class="chiplist glass reveal">
+          <span class="kicker">Tecnologías digitales</span>
+          <div class="chips reveal-group">
+            <span class="tchip brand" style="--i:0"><svg class="ico"><use href="#i-search"/></svg>Investigar</span>
+            <span class="tchip brand" style="--i:1"><svg class="ico"><use href="#i-layers"/></svg>Documentar</span>
+            <span class="tchip brand" style="--i:2"><svg class="ico"><use href="#i-sparkles"/></svg>Programar</span>
+            <span class="tchip brand" style="--i:3"><svg class="ico"><use href="#i-clapperboard"/></svg>Diseñar</span>
+            <span class="tchip brand" style="--i:4"><svg class="ico"><use href="#i-film"/></svg>Filmar</span>
+            <span class="tchip brand" style="--i:5"><svg class="ico"><use href="#i-scissors"/></svg>Editar</span>
+            <span class="tchip brand" style="--i:6"><svg class="ico"><use href="#i-mic"/></svg>Comunicar</span>
+          </div>
+        </div>
+      </div>
+
+      <figure class="quote-foto quote-ilus mt-8 reveal">
+        <img src="assets/ilus-encuentro.jpg" alt="" width="1600" height="686" loading="lazy">
+        <div class="quote-foto-txt">
+          <svg class="ico" aria-hidden="true"><use href="#i-quote"/></svg>
+          <blockquote>La innovación también nace de las experiencias que vivimos, de los encuentros que compartimos y de nuestra capacidad para estar presentes.</blockquote>
+        </div>
+      </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= 08 · ESTUDIANTES PROTAGONISTAS ======================= -->
+  <section id="protagonistas" class="panel" aria-labelledby="t-prot">
+    <div class="inner">
+      <div class="max-3xl stack reveal">
+        <h2 class="h2" id="t-prot">De usuarios a productores de conocimiento</h2>
+        <p class="prose">Los estudiantes formulan preguntas, investigan, contrastan fuentes, construyen argumentos y producen contenidos audiovisuales para compartir conocimientos y promover nuevas conversaciones en la comunidad educativa.</p>
+        <p class="prose">Cada etapa combina trabajo desconectado del celular —lectura, escritura, debate y trabajo en equipo— con momentos de uso tecnológico pautado, en los que la herramienta se activa con un propósito y un tiempo definidos.</p>      </div>
+
+      <div class="grid cols-2-sm cols-4-lg mt-8 reveal-group">
+        <article class="proceso glass lift" style="--i:0">
+          <div class="photo r43"><img src="assets/ph-investigacion-real.jpg" alt="Dos estudiantes resuelven juntos una actividad en la computadora; uno señala la pantalla" width="1024" height="768" loading="lazy"></div>
+          <div class="body"><div class="head"><span class="badge brand"><svg class="ico"><use href="#i-search"/></svg></span><span><em>01</em>Investigación</span></div><p class="small mt-3">Formulan preguntas y buscan información en libros, entrevistas y fuentes digitales consultadas en momentos pautados.</p></div>
+          <span class="bar" aria-hidden="true"></span>
+        </article>
+        <article class="proceso glass lift" style="--i:1">
+          <div class="photo r43"><img src="assets/ph-guion-real.jpg" alt="Dos estudiantes escriben juntas en un cuaderno sobre el banco del aula" width="1024" height="768" loading="lazy"></div>
+          <div class="body"><div class="head"><span class="badge light"><svg class="ico"><use href="#i-messages-square"/></svg></span><span><em>02</em>Guión</span></div><p class="small mt-3">Escriben, debaten en grupo y ordenan las ideas sin pantallas de por medio.</p></div>
+          <span class="bar" aria-hidden="true"></span>
+        </article>
+        <article class="proceso glass lift" style="--i:2">
+          <div class="photo r43"><img src="assets/ph-rodaje-real.jpg" alt="Un estudiante filma con el celular a un compañero que actúa en el parque de la escuela" width="1024" height="768" loading="lazy"></div>
+          <div class="body"><div class="head"><span class="badge brand"><svg class="ico"><use href="#i-film"/></svg></span><span><em>03</em>Rodaje</span></div><p class="small mt-3">Dramatizan y registran con la tecnología habilitada para esa etapa, con acompañamiento docente.</p></div>
+          <span class="bar" aria-hidden="true"></span>
+        </article>
+        <article class="proceso glass lift" style="--i:3">
+          <div class="photo r43"><img src="assets/ph-edicion-real.jpg" alt="Dos estudiantes trabajan juntos frente a una computadora con un programa de diseño 3D" width="1024" height="768" loading="lazy"></div>
+          <div class="body"><div class="head"><span class="badge light"><svg class="ico"><use href="#i-scissors"/></svg></span><span><em>04</em>Edición</span></div><p class="small mt-3">Montan y revisan el material en un tiempo de uso definido, y comparten el resultado con la comunidad.</p></div>
+          <span class="bar" aria-hidden="true"></span>
+        </article>
+      </div>
+
+      <div class="grid cols-3-lg mt-6 reveal-group" style="grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))">
+        <figure class="testimonio glass" style="--i:0"><svg class="ico" aria-hidden="true"><use href="#i-quote"/></svg><blockquote>Al principio me costó acostumbrarme a no tener el celular a mano, pero después me di cuenta de que participaba más en clase, hablaba más con mis compañeros y podía concentrarme mejor en las actividades.</blockquote><figcaption>Estudiante de Nivel Secundario</figcaption></figure>
+        <figure class="testimonio glass" style="--i:1"><svg class="ico" aria-hidden="true"><use href="#i-quote"/></svg><blockquote>Valoramos que la escuela genere espacios donde nuestros hijos puedan conectarse con lo que sucede a su alrededor, compartir experiencias y aprender a utilizar la tecnología de manera más consciente y responsable.</blockquote><figcaption>Familia de NEA Nivel Secundario</figcaption></figure>
+        <figure class="testimonio glass" style="--i:2"><svg class="ico" aria-hidden="true"><use href="#i-quote"/></svg><blockquote>El proyecto nos permitió recuperar algo fundamental: la atención y el encuentro en el aula. Hoy vemos más intercambios entre los estudiantes, mayor participación y mejores oportunidades para construir aprendizajes juntos.</blockquote><figcaption>Docente de NEA</figcaption></figure>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======================= 09 · CÁPSULAS ======================= -->
+  <section id="capsulas" class="panel" aria-labelledby="t-caps">
+    <div class="inner">
+      <div class="max-3xl stack reveal">
+        <h2 class="h2" id="t-caps">Una pregunta. Nuevas ideas. Una conversación que continúa.</h2>
+        <p class="prose">Las Cápsulas CI NEA son producciones audiovisuales breves creadas con participación estudiantil y acompañamiento docente. Cada episodio invita a comprender una situación, reconocer hábitos y abrir una conversación en la escuela y en casa.</p>
+      </div>
+
+      <div class="filtros reveal" role="group" aria-label="Filtrar cápsulas por eje" data-filtros>
+        <button type="button" class="filtro" aria-pressed="true" data-filtro="todas">Todas</button>
+        <button type="button" class="filtro" aria-pressed="false" data-filtro="1" data-bajada="Condiciones para concentrarse, comprender y recordar.">Atención, memoria y aprendizaje</button>
+        <button type="button" class="filtro" aria-pressed="false" data-filtro="2" data-bajada="Hábitos digitales, estímulos y metas sostenidas.">Motivación y construcción de hábitos</button>
+        <button type="button" class="filtro" aria-pressed="false" data-filtro="3" data-bajada="Comparación social, aprobación, exposición y descanso.">Bienestar, identidad y vínculos</button>
+        <button type="button" class="filtro" aria-pressed="false" data-filtro="4" data-bajada="Costos de alternar permanentemente entre actividades.">Atención y organización de las tareas</button>
+        <button type="button" class="filtro" aria-pressed="false" data-filtro="5" data-bajada="Rutinas de estudio, descanso y autorregulación.">Aprendizaje, plasticidad y hábitos</button>
+      </div>
+      <p class="bajada" data-bajada-txt aria-live="polite" hidden></p>
+
+      <div class="grid cols-2-sm cols-3-lg mt-6 reveal-group" data-capsulas>
+        <button type="button" class="capsula card glass lift" style="--i:0" data-ejes="todas" data-video="U5AdpXYGcWs" data-vertical data-desc="El equipo directivo presenta el sentido pedagógico de CI NEA."><h3 class="cap-title">Introducción al proyecto</h3><p class="cap-name">Directivos</p><p class="small">El equipo directivo presenta el sentido pedagógico de CI NEA.</p><span class="btn btn-primary btn-sm play">Ver la cápsula <svg class="ico"><use href="#i-circle-play"/></svg></span></button>
+        <button type="button" class="capsula card glass lift" style="--i:1" data-ejes="todas" data-video="A-ademluQSM" data-vertical data-desc="Los estudiantes cuentan cómo viven la propuesta en el aula."><h3 class="cap-title">Introducción al proyecto</h3><p class="cap-name">Estudiantes</p><p class="small">Los estudiantes cuentan cómo viven la propuesta en el aula.</p><span class="btn btn-primary btn-sm play">Ver la cápsula <svg class="ico"><use href="#i-circle-play"/></svg></span></button>
+        <button type="button" class="capsula card glass lift" style="--i:2" data-ejes="1" data-video="YI-0BX4b4Y8" data-vertical data-desc="¿Qué ocurre con la atención cuando aparecen las interrupciones?"><h3 class="cap-title">Cápsula 1</h3><p class="cap-name">Atención y memoria de trabajo</p><p class="small">¿Qué ocurre con la atención cuando aparecen las interrupciones?</p><span class="btn btn-primary btn-sm play">Ver la cápsula <svg class="ico"><use href="#i-circle-play"/></svg></span></button>
+        <button type="button" class="capsula card glass lift" style="--i:3" data-ejes="2" data-video="nDmu3pB3TEE" data-vertical data-desc="La lógica de la recompensa inmediata en las redes sociales."><h3 class="cap-title">Cápsula 2</h3><p class="cap-name">Likes y dopamina</p><p class="small">La lógica de la recompensa inmediata en las redes sociales.</p><span class="btn btn-primary btn-sm play">Ver la cápsula <svg class="ico"><use href="#i-circle-play"/></svg></span></button>
+        <button type="button" class="capsula card glass lift" style="--i:4" data-ejes="5" data-video="BVdv8q9R3GM" data-vertical data-desc="Los hábitos pueden transformarse con rutina y reflexión."><h3 class="cap-title">Cápsula 3</h3><p class="cap-name">Plasticidad cerebral y hábitos</p><p class="small">Los hábitos pueden transformarse con rutina y reflexión.</p><span class="btn btn-primary btn-sm play">Ver la cápsula <svg class="ico"><use href="#i-circle-play"/></svg></span></button>
+        <button type="button" class="capsula card glass lift" style="--i:5" data-ejes="3" data-video="SzvG3vEckt4" data-vertical data-desc="Comparación social, autoestima y búsqueda de aprobación."><h3 class="cap-title">Cápsula 4</h3><p class="cap-name">Aprobación en redes sociales</p><p class="small">Comparación social, autoestima y búsqueda de aprobación.</p><span class="btn btn-primary btn-sm play">Ver la cápsula <svg class="ico"><use href="#i-circle-play"/></svg></span></button>
+        <!-- PENDIENTE: el prototipo usa el mismo ID de video que la Cápsula 4. Reemplazar por el ID correcto. -->
+        <button type="button" class="capsula card glass lift" style="--i:6" data-ejes="2" data-video="SzvG3vEckt4" data-vertical data-desc="Elegir metas sostenidas frente a los estímulos inmediatos."><h3 class="cap-title">Cápsula 5</h3><p class="cap-name">Motivación, perseverancia y construcción de aprendizajes</p><p class="small">Elegir metas sostenidas frente a los estímulos inmediatos.</p><span class="btn btn-primary btn-sm play">Ver la cápsula <svg class="ico"><use href="#i-circle-play"/></svg></span></button>
+        <button type="button" class="capsula card glass lift" style="--i:7" data-ejes="4" data-video="czy3-UeID6k" data-desc="El costo de alternar permanentemente entre actividades."><h3 class="cap-title">Cápsula 6</h3><p class="cap-name">El efecto multitarea</p><p class="small">El costo de alternar permanentemente entre actividades.</p><span class="btn btn-primary btn-sm play">Ver la cápsula <svg class="ico"><use href="#i-circle-play"/></svg></span></button>
+      </div>
+      <p class="sin-capsulas glass" data-sin-capsulas hidden>Este eje todavía no tiene cápsulas publicadas. Las próximas producciones estudiantiles lo van a abordar.</p>
+    </div>
+  </section>
+
+  <!-- ======================= EN FAMILIA ======================= -->
+  <section id="familia" class="panel" aria-labelledby="t-familia">
+    <div class="inner">
+      <div class="reveal">
+        <h2 class="h2" id="t-familia">Conversaciones que continúan en casa</h2>
+      </div>
+      <div class="grid-2 center mt-6">
+        <div class="reveal">
+          <p class="prose">Las familias participan mirando las cápsulas, compartiendo experiencias y construyendo pequeños acuerdos sobre los momentos que desean proteger. Esos acuerdos dialogan con el <a class="aic" href="assets/docs/AIC_NEA_2026.pdf" target="_blank" rel="noopener" title="Ver el Acuerdo Institucional de Convivencia (PDF)">AIC</a>: sus reflexiones regresan a la escuela y enriquecen el trabajo pedagógico.</p>
+
+          <div class="accordion mt-6">
+            <details name="familia"><summary>¿Cuándo el celular aporta valor?<svg class="ico chev"><use href="#i-chevron-down"/></svg></summary><div class="acc-body">Identificar juntos los momentos en que el teléfono resuelve, conecta o ayuda a crear algo.</div></details>
+            <details name="familia"><summary>¿Cuándo interrumpe?<svg class="ico chev"><use href="#i-chevron-down"/></svg></summary><div class="acc-body">Reconocer las situaciones en las que la pantalla corta una conversación, una comida o el descanso.</div></details>
+            <details name="familia"><summary>¿Qué hábitos reconocemos?<svg class="ico chev"><use href="#i-chevron-down"/></svg></summary><div class="acc-body">Observar sin juzgar: horarios, usos automáticos y momentos de mayor consumo.</div></details>
+            <details name="familia"><summary>¿Qué momentos queremos proteger?<svg class="ico chev"><use href="#i-chevron-down"/></svg></summary><div class="acc-body">Elegir dos o tres instancias familiares que se mantengan libres de pantallas.</div></details>
+            <details name="familia"><summary>¿Qué cambio pequeño podemos probar juntos?<svg class="ico chev"><use href="#i-chevron-down"/></svg></summary><div class="acc-body">Acordar un cambio concreto y revisable, con una fecha para volver a conversarlo.</div></details>
+          </div>
+
+          <div class="row mt-6">
+            <a href="#" class="btn btn-primary" data-pending="La guía para conversar en familia estará disponible próximamente.">Descargar guía para conversar en familia <svg class="ico"><use href="#i-download"/></svg></a>
+          </div>
+        </div>
+        <div class="photo r43 reveal"><img src="assets/ph-familia-real.jpg" alt="Una madre y un padre conversan en el sillón del living con sus dos hijos adolescentes, que llevan el uniforme de NEA" width="1200" height="900" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= 12 · ACUERDOS / RECURSOS ======================= -->
+  <section id="acuerdos" class="panel" aria-labelledby="t-acuerdos">
+    <div class="inner">
+      <div class="max-3xl stack reveal">
+        <h2 class="h2" id="t-acuerdos">Acuerdos que se construyen con otros</h2>
+      </div>
+
+      <div class="grid-2 mt-6">
+        <div class="reveal">
+          <div class="stack">
+            <p class="prose">CI NEA funciona dentro del <strong><a class="aic" href="assets/docs/AIC_NEA_2026.pdf" target="_blank" rel="noopener" title="Ver el Acuerdo Institucional de Convivencia (PDF)">Acuerdo Institucional de Convivencia (AIC)</a></strong>, el marco que rige el comportamiento, las pautas, las normas y las propuestas que se llevan adelante durante el año. El AIC se construye con estudiantes, docentes, equipos de conducción y familias.</p>
+            <p class="prose">El Consejo Institucional de Convivencia (CIC) revisa el <a class="aic" href="assets/docs/AIC_NEA_2026.pdf" target="_blank" rel="noopener" title="Ver el Acuerdo Institucional de Convivencia (PDF)">AIC</a>, analiza situaciones, impulsa campañas, selecciona nuevas temáticas, participa en producciones y propone mejoras. La participación estudiantil aporta legitimidad y transforma las pautas en acuerdos de cuidado.</p>
+          </div>
+
+          <div class="accordion mt-4">
+            <details name="docs" open><summary><span class="lbl"><svg class="ico"><use href="#i-shield-check"/></svg>Acuerdo Institucional de Convivencia (AIC)</span><svg class="ico chev"><use href="#i-chevron-down"/></svg></summary><div class="acc-body">Documento marco de la convivencia en NEA. Además de las normas generales del año, determina cómo funciona Conexiones Inteligentes: el uso del bolsillero, la activación con propósito, las excepciones y las responsabilidades de cada actor.<div class="row mt-3"><a class="btn btn-primary btn-sm" href="assets/docs/AIC_NEA_2026.pdf" target="_blank" rel="noopener" title="Ver el Acuerdo Institucional de Convivencia (PDF)"><svg class="ico"><use href="#i-file-text"/></svg> Ver el AIC completo</a><a class="btn btn-ghost btn-sm" href="assets/docs/AIC_NEA_2026.pdf#page=23" target="_blank" rel="noopener" title="Ver el Acuerdo Institucional de Convivencia (PDF)">Capítulo CI NEA</a></div></div></details>
+            <details name="docs"><summary><span class="lbl"><svg class="ico"><use href="#i-shield-check"/></svg>Protocolo institucional</span><svg class="ico chev"><use href="#i-chevron-down"/></svg></summary><div class="acc-body">Establecido por el AIC, define el uso del bolsillero, los tiempos de guardado y el rol docente en cada clase. <a class="aic" href="assets/docs/AIC_NEA_2026.pdf#page=9" target="_blank" rel="noopener" title="Ver el Acuerdo Institucional de Convivencia (PDF)">Ver en el AIC</a>.</div></details>
+            <details name="docs"><summary><span class="lbl"><svg class="ico"><use href="#i-shield-check"/></svg>Excepciones de uso</span><svg class="ico chev"><use href="#i-chevron-down"/></svg></summary><div class="acc-body">Situaciones previstas (motivos de salud, accesibilidad o actividades pedagógicas) que habilitan el uso del dispositivo.</div></details>
+            <details name="docs"><summary><span class="lbl"><svg class="ico"><use href="#i-shield-check"/></svg>Abordaje gradual de incumplimientos</span><svg class="ico chev"><use href="#i-chevron-down"/></svg></summary><div class="acc-body">Escala de acompañamiento prevista: conversaciones, registro, comunicación familiar y acuerdos de mejora.</div></details>
+          </div>
+        </div>
+
+        <div class="stack reveal">
+          <div class="red glass">
+            <span class="kicker"><svg class="ico"><use href="#i-network"/></svg>Articulación curricular</span>
+            <div class="areas reveal-group">
+              <span class="centro">Conexiones Inteligentes</span>
+              <span class="area" style="--i:0">Construcción de la Ciudadanía</span>
+              <span class="area" style="--i:1">Salud y Adolescencia</span>
+              <span class="area" style="--i:2">Comunicación, Cultura y Sociedad</span>
+              <span class="area" style="--i:3">Prácticas del Lenguaje</span>
+              <span class="area" style="--i:4">Biología</span>
+              <span class="area" style="--i:5">Psicología</span>
+              <span class="area" style="--i:6">Educación Artística</span>
+              <span class="area" style="--i:7">Tecnología</span>
+              <span class="area" style="--i:8">Educación Física</span>
+              <span class="area" style="--i:9">Literatura</span>
+              <span class="area" style="--i:10">Filosofía</span>
+              <span class="area" style="--i:11">Radio NEA</span>
+            </div>
+          </div>
+          <div class="photo r43">
+            <img src="assets/ph-comunidad-real.jpg" alt="Estudiantes y adultos de la escuela reunidos alrededor de una mesa larga conversando sobre los acuerdos" width="1200" height="900" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= 14 · CONTEXTO ======================= -->
+  <section id="contexto" class="panel" aria-labelledby="t-ctx">
+    <div class="inner">
+      <div class="grid split-ctx" style="gap:2rem">
+        <div class="reveal">
+          <h2 class="h2" id="t-ctx">NEA desarrolla una propuesta integral de ciudadanía digital y aprendizaje.</h2>
+          <div class="stack mt-4">
+            <p class="prose">La regulación de los teléfonos en las escuelas forma parte de un debate creciente en la Argentina y en el mundo. CI NEA aporta una experiencia institucional concreta: combina una pauta visible, escrita en el <a class="aic" href="assets/docs/AIC_NEA_2026.pdf" target="_blank" rel="noopener" title="Ver el Acuerdo Institucional de Convivencia (PDF)">AIC</a>, con alfabetización digital, participación, producción de conocimiento y revisión periódica de los acuerdos.</p>
+            <p class="prose">El rasgo pionero está en comprender que organizar el uso del celular es el punto de partida para enseñar atención, autonomía, convivencia y criterio tecnológico.</p>
+          </div>
+          <div class="marco glass mt-6">
+            <h3 class="marco-title"><svg class="ico"><use href="#i-compass"/></svg>Marco educativo</h3>
+            <p class="small">CI NEA se apoya en tres pilares institucionales.</p>
+            <ul class="modal-list">
+              <li><svg class="ico"><use href="#i-shield-check"/></svg><span><b><a class="aic" href="assets/docs/AIC_NEA_2026.pdf" target="_blank" rel="noopener" title="Ver el Acuerdo Institucional de Convivencia (PDF)">Acuerdo Institucional de Convivencia (AIC)</a>:</b> marco que rige las normas y propuestas del año y regula el programa.</span></li>
+              <li><svg class="ico"><use href="#i-sparkles"/></svg><span><b>Metodología STEAM+H:</b> la tecnología se elige según la experiencia de aprendizaje.</span></li>
+              <li><svg class="ico"><use href="#i-users"/></svg><span><b>Participación estudiantil:</b> el CIC revisa los acuerdos y propone mejoras.</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="grid reveal-group" style="gap:.75rem">
+          <div class="rasgo glass lift" style="--i:0"><h3>Pauta visible</h3><p class="small">Un acuerdo claro, escrito en el <a class="aic" href="assets/docs/AIC_NEA_2026.pdf" target="_blank" rel="noopener" title="Ver el Acuerdo Institucional de Convivencia (PDF)">AIC</a> y conocido por toda la comunidad.</p></div>
+          <div class="rasgo glass lift" style="--i:1"><h3>Alfabetización digital</h3><p class="small">Comprender los mecanismos, no solo restringirlos.</p></div>
+          <div class="rasgo glass lift" style="--i:2"><h3>Revisión periódica</h3><p class="small">El CIC evalúa y ajusta el <a class="aic" href="assets/docs/AIC_NEA_2026.pdf" target="_blank" rel="noopener" title="Ver el Acuerdo Institucional de Convivencia (PDF)">AIC</a> junto con la comunidad.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ======================= PIE ======================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div>
+      <a href="#inicio" class="brand-link">
+        <img src="assets/nea-logo.png" alt="Logo Colegio NEA" width="300" height="280">
+        <span class="sep" aria-hidden="true"></span>
+        <span class="names"><b>CI NEA</b><small>Conexiones Inteligentes</small></span>
+      </a>
+      <p class="small mt-4" style="max-width:22rem">Propuesta institucional del Colegio Nueva Escuela Argentina (NEA), La Plata, enmarcada en el <a class="aic" href="assets/docs/AIC_NEA_2026.pdf" target="_blank" rel="noopener" title="Ver el Acuerdo Institucional de Convivencia (PDF)">Acuerdo Institucional de Convivencia (AIC)</a>.</p>
+    </div>
+    <div>
+      <h4>Recorrido</h4>
+      <ul>
+        <li><a href="#inicio">El proyecto</a></li>
+        <li><a href="#como-funciona">Cómo funciona</a></li>
+        <li><a href="#por-que">Por qué importa</a></li>
+        <li><a href="#capsulas">Cápsulas</a></li>
+        <li><a href="#familia">En familia</a></li>
+        <li><a href="#acuerdos">Recursos</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Recursos</h4>
+      <ul>
+        <li><a href="assets/docs/AIC_NEA_2026.pdf" target="_blank" rel="noopener">Acuerdo Institucional de Convivencia (PDF)</a></li>
+        <li><a href="#como-funciona">Protocolo del bolsillero</a></li>
+        <li><a href="#familia">Guía para familias</a></li>
+        <li><a href="#capsulas">Cápsulas por eje</a></li>
+      </ul>
+    </div>
+    <p class="legal">© <span data-year>2026</span> Colegio NEA · La Plata. Las imágenes son provisorias.</p>
+  </div>
+</footer>
+
+<!-- ======================= DIÁLOGOS ======================= -->
+<dialog class="modal" id="modal" aria-labelledby="modal-title">
+  <button class="icon-btn modal-close" type="button" aria-label="Cerrar" data-close><svg class="ico"><use href="#i-x"/></svg></button>
+  <div data-modal-content></div>
+</dialog>
+
+<div class="toast" role="status" aria-live="polite" data-toast></div>
+
+<!-- Contenido de los diálogos (plantillas nativas) -->
+<template id="m-protocolo">
+  <h3 class="modal-title" id="modal-title"><svg class="ico"><use href="#i-shield-check"/></svg>Protocolo institucional · AIC</h3>
+  <p class="modal-desc">El <a class="aic" href="assets/docs/AIC_NEA_2026.pdf" target="_blank" rel="noopener" title="Ver el Acuerdo Institucional de Convivencia (PDF)">Acuerdo Institucional de Convivencia (AIC)</a> rige el comportamiento, las pautas, las normas y las propuestas del año, y determina cómo funciona Conexiones Inteligentes.</p>
+  <div class="modal-body">
+    <ul class="modal-list">
+      <li><svg class="ico"><use href="#i-smartphone"/></svg>Uso de bolsilleros numerados al comenzar cada clase.</li>
+      <li><svg class="ico"><use href="#i-lock-open"/></svg>Activación con propósito, tiempo y consigna definidos por el docente.</li>
+      <li><svg class="ico"><use href="#i-info"/></svg>Excepciones previstas: salud, accesibilidad y actividades pedagógicas.</li>
+      <li><svg class="ico"><use href="#i-users"/></svg>Responsabilidades compartidas entre escuela, estudiantes y familias.</li>
+      <li><svg class="ico"><use href="#i-repeat"/></svg>Revisión periódica del acuerdo en el Consejo Institucional de Convivencia.</li>
+    </ul>
+    <div class="photo r43"><img src="assets/ph-bolsillero.jpg" alt="Bolsilleros numerados en el aula"></div>
+    <a class="btn btn-primary btn-sm" href="assets/docs/AIC_NEA_2026.pdf#page=9" target="_blank" rel="noopener" title="Ver el Acuerdo Institucional de Convivencia (PDF)"><svg class="ico"><use href="#i-file-text"/></svg> Ver el protocolo en el AIC (PDF)</a>
+  </div>
+</template>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
